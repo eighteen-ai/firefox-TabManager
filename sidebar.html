@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <title>Tab Organizer Pro</title>
+  <link rel="stylesheet" href="css/app.css">
+  <style>body.popup-body { width: 100%; min-width: unset; max-height: 100vh; height: 100vh; }</style>
+</head>
+<body class="popup-body sidepanel-body">
+  <header class="app-header">
+    <div class="header-top">
+      <h1 class="app-title">Tab Organizer Pro</h1>
+    </div>
+    <div class="search-bar">
+      <input type="text" id="search" placeholder="Rechercher un onglet..." autocomplete="off">
+    </div>
+    <nav class="nav-tabs">
+      <button class="nav-btn active" data-view="tabs">Onglets</button>
+      <button class="nav-btn" data-view="groups">Groupes</button>
+      <button class="nav-btn" data-view="sessions">Sessions</button>
+      <button class="nav-btn" data-view="workspaces">Espaces</button>
+      <button class="nav-btn" data-view="focus">Focus</button>
+      <button class="nav-btn" data-view="settings">&#9881;</button>
+    </nav>
+  </header>
+  <main id="content" class="app-content"></main>
+  <footer class="app-footer"><div id="stats-bar" class="stats-bar"></div></footer>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

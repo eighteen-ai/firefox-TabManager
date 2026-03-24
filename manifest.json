@@ -1,0 +1,63 @@
+{
+  "manifest_version": 2,
+  "name": "Tab Organizer Pro",
+  "version": "1.0.0",
+  "description": "Organisez, regroupez et gerez vos onglets Firefox avec puissance et simplicite.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "tab-organizer-pro@eighteen-ai",
+      "strict_min_version": "91.0"
+    }
+  },
+  "permissions": [
+    "tabs",
+    "storage",
+    "alarms",
+    "notifications"
+  ],
+  "browser_action": {
+    "default_popup": "popup.html",
+    "default_title": "Tab Organizer Pro",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "sidebar_action": {
+    "default_panel": "sidebar.html",
+    "default_title": "Tab Organizer Pro",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    },
+    "open_at_install": false
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "commands": {
+    "search-tabs": {
+      "suggested_key": { "default": "Ctrl+Shift+F" },
+      "description": "Rechercher un onglet"
+    },
+    "save-session": {
+      "suggested_key": { "default": "Ctrl+Shift+S" },
+      "description": "Sauvegarder la session"
+    },
+    "close-duplicates": {
+      "suggested_key": { "default": "Ctrl+Shift+D" },
+      "description": "Fermer les doublons"
+    },
+    "toggle-focus": {
+      "suggested_key": { "default": "Ctrl+Shift+P" },
+      "description": "Activer/Desactiver le mode Focus"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
